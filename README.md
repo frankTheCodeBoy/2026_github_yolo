@@ -1,2 +1,2 @@
 # 2026_github_yolo
-New repo - ptoject in waiting. 
+Hello World project, starts now! 
